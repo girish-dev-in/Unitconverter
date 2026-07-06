@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/UnitConverter.Api/UnitConverter.Api.csproj" />
+    <Project Path="src/UnitConverter.Application/UnitConverter.Application.csproj" />
+    <Project Path="src/UnitConverter.Domain/UnitConverter.Domain.csproj" />
+    <Project Path="src/UnitConverter.Infrastructure/UnitConverter.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/UnitConverter.Api.Tests/UnitConverter.Api.Tests.csproj" />
+    <Project Path="tests/UnitConverter.Application.Tests/UnitConverter.Application.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,27 @@
+# Binaries, caches and logs
+bin/
+obj/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.cache
+*.log
+*.ldf
+*.pdb
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+
+# IDE
+.DS_Store
+Thumbs.db
+
+# Test results
+TestResults/
+
+# Local user-specific files
+appsettings.local.json
